@@ -1,0 +1,5 @@
+# Ignore build and temporary files
+*.o
+*.d
+*.swp
+.DS_Store
